@@ -1,5 +1,9 @@
 # DiffEqReactant.jl
 
+> **Note**: this package is a [Claude Fable 5](https://www.anthropic.com/news/claude-fable-5-mythos-5)
+> experiment — designed, implemented, and verified in an agentic session (human-directed,
+> AI-executed). Treat it accordingly.
+
 **Experimental** Reactant.jl/XLA-compatible ODE solving for GPU training of universal
 differential equations (UDEs). Adaptive Tsit5 forward solves trace to StableHLO and run
 on CPU/GPU; gradients come from a verified **record-and-replay** discrete adjoint that
